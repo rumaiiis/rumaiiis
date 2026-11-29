@@ -174,6 +174,50 @@ I convert attacker behavior and telemetry into practical detections, stronger vi
       </p>
     </td>
   </tr>
+  <tr>
+    <td width="33%" valign="top">
+      <h3><a href="https://github.com/rumaiiis/evtx-triage">evtx-triage</a></h3>
+      <p>DFIR command-line tool for fast incident response triage of Windows event logs. Normalised UTC timeline, 8 built-in detections, Sigma rule matching, HTML incident reports.</p>
+      <p>
+        <img src="https://img.shields.io/badge/DFIR-050b08?style=flat-square&logoColor=00ff88" alt="DFIR" />
+        <img src="https://img.shields.io/badge/EVTX-050b08?style=flat-square&logoColor=00ff88" alt="EVTX" />
+        <img src="https://img.shields.io/badge/Sigma-050b08?style=flat-square&logoColor=00ff88" alt="Sigma" />
+      </p>
+    </td>
+    <td width="33%" valign="top">
+      <h3><a href="https://github.com/rumaiiis/phish-analyzer">phish-analyzer</a></h3>
+      <p>SOC triage tool for suspicious emails. Header analysis, URL unwrapping (Safe Links, Proofpoint, Mimecast), attachment inspection, risk scoring, IOC extraction in CSV and STIX 2.1.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Phishing-050b08?style=flat-square&logoColor=00ff88" alt="Phishing" />
+        <img src="https://img.shields.io/badge/SOC-050b08?style=flat-square&logoColor=00ff88" alt="SOC" />
+        <img src="https://img.shields.io/badge/STIX-050b08?style=flat-square&logoColor=00ff88" alt="STIX" />
+      </p>
+    </td>
+    <td width="33%" valign="top">
+      <h3><a href="https://github.com/rumaiiis/entra-posture-audit">entra-posture-audit</a></h3>
+      <p>Read-only Entra ID security audit. MFA, Conditional Access, privileged roles, app permissions, guest access. Mapped to CIS M365 Benchmark, ISO 27001, and NIST CSF 2.0.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Entra%20ID-050b08?style=flat-square&logoColor=00ff88" alt="Entra ID" />
+        <img src="https://img.shields.io/badge/Compliance-050b08?style=flat-square&logoColor=00ff88" alt="Compliance" />
+        <img src="https://img.shields.io/badge/Graph%20API-050b08?style=flat-square&logoColor=00ff88" alt="Graph API" />
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top">
+      <h3><a href="https://github.com/rumaiiis/sentinel-coverage-dashboard">sentinel-coverage-dashboard</a></h3>
+      <p>Detection engineering health tool for Microsoft Sentinel. ATT&CK coverage mapping, gap analysis for ransomware and phishing, rule quality checks, Navigator layer export.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Sentinel-050b08?style=flat-square&logoColor=00ff88" alt="Sentinel" />
+        <img src="https://img.shields.io/badge/ATT%26CK-050b08?style=flat-square&logoColor=00ff88" alt="ATT&CK" />
+        <img src="https://img.shields.io/badge/Dashboard-050b08?style=flat-square&logoColor=00ff88" alt="Dashboard" />
+      </p>
+    </td>
+    <td width="33%" valign="top">
+    </td>
+    <td width="33%" valign="top">
+    </td>
+  </tr>
 </table>
 
 ---
