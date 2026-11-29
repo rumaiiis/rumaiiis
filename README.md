@@ -214,8 +214,51 @@ I convert attacker behavior and telemetry into practical detections, stronger vi
       </p>
     </td>
     <td width="33%" valign="top">
+      <h3><a href="https://github.com/rumaiiis/threat-intel-aggregator">threat-intel-aggregator</a></h3>
+      <p>Aggregate IOCs from free threat intel feeds (URLhaus, ThreatFox, Feodo, OTX). SQLite cache, deduplication, feed overlap analysis, STIX 2.1 and Sentinel TI export.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Threat%20Intel-050b08?style=flat-square&logoColor=00ff88" alt="Threat Intel" />
+        <img src="https://img.shields.io/badge/STIX-050b08?style=flat-square&logoColor=00ff88" alt="STIX" />
+        <img src="https://img.shields.io/badge/IOC-050b08?style=flat-square&logoColor=00ff88" alt="IOC" />
+      </p>
     </td>
     <td width="33%" valign="top">
+      <h3><a href="https://github.com/rumaiiis/yara-forge">yara-forge</a></h3>
+      <p>YARA rule development workbench. Syntax validation, auto-generation from samples, string analysis, quality scoring, file scanning.</p>
+      <p>
+        <img src="https://img.shields.io/badge/YARA-050b08?style=flat-square&logoColor=00ff88" alt="YARA" />
+        <img src="https://img.shields.io/badge/Malware-050b08?style=flat-square&logoColor=00ff88" alt="Malware" />
+        <img src="https://img.shields.io/badge/DFIR-050b08?style=flat-square&logoColor=00ff88" alt="DFIR" />
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top">
+      <h3><a href="https://github.com/rumaiiis/soc-metrics-tracker">soc-metrics-tracker</a></h3>
+      <p>SOC performance dashboard. MTTD, MTTR, false positive rates, analyst workload, alert-to-incident ratios. Trend charts and HTML reports for SOC leadership.</p>
+      <p>
+        <img src="https://img.shields.io/badge/SOC-050b08?style=flat-square&logoColor=00ff88" alt="SOC" />
+        <img src="https://img.shields.io/badge/Metrics-050b08?style=flat-square&logoColor=00ff88" alt="Metrics" />
+        <img src="https://img.shields.io/badge/Dashboard-050b08?style=flat-square&logoColor=00ff88" alt="Dashboard" />
+      </p>
+    </td>
+    <td width="33%" valign="top">
+      <h3><a href="https://github.com/rumaiiis/cloud-audit-toolkit">cloud-audit-toolkit</a></h3>
+      <p>Read-only AWS security audit. IAM policy analysis, public S3 buckets, security groups, CloudTrail coverage. CIS AWS Benchmark mapping. Mock mode included.</p>
+      <p>
+        <img src="https://img.shields.io/badge/AWS-050b08?style=flat-square&logoColor=00ff88" alt="AWS" />
+        <img src="https://img.shields.io/badge/IAM-050b08?style=flat-square&logoColor=00ff88" alt="IAM" />
+        <img src="https://img.shields.io/badge/CIS-050b08?style=flat-square&logoColor=00ff88" alt="CIS" />
+      </p>
+    </td>
+    <td width="33%" valign="top">
+      <h3><a href="https://github.com/rumaiiis/network-pcap-analyzer">network-pcap-analyzer</a></h3>
+      <p>Parse PCAPs for DNS queries, HTTP requests, TLS SNI, beaconing detection, and data exfiltration heuristics. Timeline output with IOC extraction.</p>
+      <p>
+        <img src="https://img.shields.io/badge/PCAP-050b08?style=flat-square&logoColor=00ff88" alt="PCAP" />
+        <img src="https://img.shields.io/badge/Network-050b08?style=flat-square&logoColor=00ff88" alt="Network" />
+        <img src="https://img.shields.io/badge/Forensics-050b08?style=flat-square&logoColor=00ff88" alt="Forensics" />
+      </p>
     </td>
   </tr>
 </table>
