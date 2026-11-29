@@ -142,6 +142,42 @@ I convert attacker behavior and telemetry into practical detections, stronger vi
 
 ---
 
+## `> featured_projects`
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <h3><a href="https://github.com/rumaiiis/sentinel-defender-lab">sentinel-defender-lab</a></h3>
+      <p>Reproducible Microsoft Sentinel & Defender XDR detection lab deployed as code. Bicep IaC, 15 KQL analytics rules, hunting queries, workbooks, playbooks, and Atomic Red Team test cards.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Bicep-050b08?style=flat-square&logoColor=00ff88" alt="Bicep" />
+        <img src="https://img.shields.io/badge/KQL-050b08?style=flat-square&logoColor=00ff88" alt="KQL" />
+        <img src="https://img.shields.io/badge/Sentinel-050b08?style=flat-square&logoColor=00ff88" alt="Sentinel" />
+      </p>
+    </td>
+    <td width="33%" valign="top">
+      <h3><a href="https://github.com/rumaiiis/detection-as-code">detection-as-code</a></h3>
+      <p>CI/CD pipeline treating Sigma detections like software. 20 rules, pytest validation harness, pySigma multi-SIEM conversion (Splunk, Elastic, Sentinel), GitHub Actions workflow.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Sigma-050b08?style=flat-square&logoColor=00ff88" alt="Sigma" />
+        <img src="https://img.shields.io/badge/Python-050b08?style=flat-square&logoColor=00ff88" alt="Python" />
+        <img src="https://img.shields.io/badge/CI%2FCD-050b08?style=flat-square&logoColor=00ff88" alt="CI/CD" />
+      </p>
+    </td>
+    <td width="33%" valign="top">
+      <h3><a href="https://github.com/rumaiiis/ai-agent-detection-pack">ai-agent-detection-pack</a></h3>
+      <p>Behaviour-based detections for LLM-driven offensive agents. 10 Sigma rules, 9 KQL queries, threat model mapping to MITRE ATT&CK, and behavioural analysis tooling.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Sigma-050b08?style=flat-square&logoColor=00ff88" alt="Sigma" />
+        <img src="https://img.shields.io/badge/KQL-050b08?style=flat-square&logoColor=00ff88" alt="KQL" />
+        <img src="https://img.shields.io/badge/AI%20Security-050b08?style=flat-square&logoColor=00ff88" alt="AI Security" />
+      </p>
+    </td>
+  </tr>
+</table>
+
+---
+
 ## `> contribution_graph`
 
 <p align="center">
