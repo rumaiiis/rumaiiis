@@ -264,7 +264,7 @@ I convert attacker behavior and telemetry into practical detections, stronger vi
   <tr>
     <td width="33%" valign="top">
       <h3><a href="https://github.com/rumaiiis/ir-playbook-runner">ir-playbook-runner</a></h3>
-      <p>Lightweight SOAR tool. YAML playbooks with 7 action types, dry-run mode, conditional branching, variable substitution, HTML run reports with secret redaction.</p>
+      <p>Lightweight SOAR tool. YAML playbooks with 13 action types, dry-run mode, conditional branching, variable substitution, HTML run reports with secret redaction.</p>
       <p>
         <img src="https://img.shields.io/badge/SOAR-050b08?style=flat-square&logoColor=00ff88" alt="SOAR" />
         <img src="https://img.shields.io/badge/IR-050b08?style=flat-square&logoColor=00ff88" alt="IR" />
