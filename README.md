@@ -261,6 +261,28 @@ I convert attacker behavior and telemetry into practical detections, stronger vi
       </p>
     </td>
   </tr>
+  <tr>
+    <td width="33%" valign="top">
+      <h3><a href="https://github.com/rumaiiis/ir-playbook-runner">ir-playbook-runner</a></h3>
+      <p>Lightweight SOAR tool. YAML playbooks with 7 action types, dry-run mode, conditional branching, variable substitution, HTML run reports with secret redaction.</p>
+      <p>
+        <img src="https://img.shields.io/badge/SOAR-050b08?style=flat-square&logoColor=00ff88" alt="SOAR" />
+        <img src="https://img.shields.io/badge/IR-050b08?style=flat-square&logoColor=00ff88" alt="IR" />
+        <img src="https://img.shields.io/badge/Automation-050b08?style=flat-square&logoColor=00ff88" alt="Automation" />
+      </p>
+    </td>
+    <td width="33%" valign="top">
+      <h3><a href="https://github.com/rumaiiis/security-toolkit-demo">security-toolkit-demo</a></h3>
+      <p>Integration demos showing security tools working together. Phishing-to-intel, EVTX-to-Sentinel, and full incident response pipelines with STIX 2.1 and ATT&CK output.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Integration-050b08?style=flat-square&logoColor=00ff88" alt="Integration" />
+        <img src="https://img.shields.io/badge/Pipeline-050b08?style=flat-square&logoColor=00ff88" alt="Pipeline" />
+        <img src="https://img.shields.io/badge/Demo-050b08?style=flat-square&logoColor=00ff88" alt="Demo" />
+      </p>
+    </td>
+    <td width="33%" valign="top">
+    </td>
+  </tr>
 </table>
 
 ---
