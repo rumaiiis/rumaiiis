@@ -142,6 +142,16 @@ I convert attacker behavior and telemetry into practical detections, stronger vi
 
 ---
 
+## `> latest_posts`
+
+| | |
+|---|---|
+| :green_circle: [Detecting LLM-Powered Offensive Agents](https://rumaiiis.github.io/blog/detecting-llm-offensive-agents/) | Behavioral detection dimensions for autonomous LLM agents, Sigma correlation rules, KQL translation |
+| :green_circle: [Building a DFIR Triage Tool in Python](https://rumaiiis.github.io/blog/building-dfir-triage-tool-python/) | EVTX parsing, pattern matching, super-timeline generation, HTML reporting |
+| :green_circle: [SOC Metrics That Actually Matter](https://rumaiiis.github.io/blog/soc-metrics-that-actually-matter/) | MTTD, MTTR, false positive rate, detection coverage ratio, escalation accuracy |
+
+---
+
 ## `> featured_projects`
 
 <table>
@@ -215,7 +225,7 @@ I convert attacker behavior and telemetry into practical detections, stronger vi
     </td>
     <td width="33%" valign="top">
       <h3><a href="https://github.com/rumaiiis/threat-intel-aggregator">threat-intel-aggregator</a></h3>
-      <p>Aggregate IOCs from free threat intel feeds (URLhaus, ThreatFox, Feodo, OTX). SQLite cache, deduplication, feed overlap analysis, STIX 2.1 and Sentinel TI export.</p>
+      <p>Aggregate IOCs from free feeds and security advisories from 42 RSS sources. Weekly threat digest generation, relevance scoring, dedup, STIX 2.1 and Sentinel export.</p>
       <p>
         <img src="https://img.shields.io/badge/Threat%20Intel-050b08?style=flat-square&logoColor=00ff88" alt="Threat Intel" />
         <img src="https://img.shields.io/badge/STIX-050b08?style=flat-square&logoColor=00ff88" alt="STIX" />
