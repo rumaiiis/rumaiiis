@@ -92,20 +92,20 @@ I convert attacker behavior and telemetry into practical detections, stronger vi
     </td>
     <td align="center" width="150">
       <img src="https://raw.githubusercontent.com/rumaiiis/rumaiiis.github.io/main/assets/images/providers/ec-council.png" width="52" alt="EC-Council" /><br>
-      <strong>CPENTv1</strong><br>
-      <sub>EC-Council</sub>
+      <strong>CPENT v1 · LPT (Master)</strong><br>
+      <sub>EC-Council · passed 2022, renewal in progress</sub>
     </td>
   </tr>
   <tr>
     <td align="center" width="150">
       <img src="https://raw.githubusercontent.com/rumaiiis/rumaiiis.github.io/main/assets/images/providers/ec-council.png" width="52" alt="EC-Council" /><br>
       <strong>CEH v11</strong><br>
-      <sub>EC-Council</sub>
+      <sub>EC-Council · passed 2021, lapsed</sub>
     </td>
     <td align="center" width="150">
       <img src="https://raw.githubusercontent.com/rumaiiis/rumaiiis.github.io/main/assets/images/providers/microsoft.ico" width="52" alt="Microsoft" /><br>
-      <strong>SC-900</strong><br>
-      <sub>Microsoft</sub>
+      <strong>SC-200 · SC-900</strong><br>
+      <sub>Microsoft · Security Operations Analyst Associate (2026)</sub>
     </td>
   </tr>
   <tr>
