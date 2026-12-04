@@ -354,16 +354,4 @@ I convert attacker behavior and telemetry into practical detections, stronger vi
   </tr>
 </table>
 
----
-
-## `> contribution_graph`
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rumaiiis/rumaiiis/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/rumaiiis/rumaiiis/output/github-contribution-grid-snake.svg" />
-    <img alt="github contribution snake" src="https://raw.githubusercontent.com/rumaiiis/rumaiiis/output/github-contribution-grid-snake-dark.svg" />
-  </picture>
-</p>
-
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:00ff88,45:05331f,100:020b07&section=footer" alt="footer" />
