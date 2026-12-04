@@ -128,10 +128,6 @@ I convert attacker behavior and telemetry into practical detections, stronger vi
   <img src="https://streak-stats.demolab.com/?user=rumaiiis&theme=dark&hide_border=true&background=000000&stroke=0B6E46&ring=00FF88&fire=00FF88&currStreakLabel=CFFFE1&sideNums=CFFFE1&currStreakNum=00FF88&sideLabels=5A7A6A&dates=5A7A6A" alt="GitHub streak" />
 </p>
 
-<p>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rumaiiis&layout=compact&hide_border=true&bg_color=000000&title_color=00ff88&text_color=cfffe1&langs_count=8" alt="Top languages" />
-</p>
-
   </td>
   </tr>
 </table>
