@@ -81,14 +81,46 @@ I convert attacker behavior and telemetry into practical detections, stronger vi
 
 ## `> certifications`
 
-| Cert | Issuer | Year |
-|------|--------|------|
-| **GCFA** -- GIAC Certified Forensic Analyst | GIAC | 2025 |
-| **CPENT · LPT (Master)** | EC-Council | 2022 |
-| **SC-200** -- Security Operations Analyst | Microsoft | 2026 |
-| **CEH v11** -- Certified Ethical Hacker | EC-Council | 2021 |
-| **SC-900** -- Security Fundamentals | Microsoft | 2022 |
-| **AZ-900** -- Azure Fundamentals | Microsoft | 2022 |
+<table>
+  <tr>
+    <td align="center" width="140">
+      <a href="https://www.credly.com/badges/5a86a15e-c149-4314-ba23-e40ad9f26d44/linked_in?t=sr5uko">
+        <img src="https://raw.githubusercontent.com/rumaiiis/rumaiiis.github.io/main/assets/images/gcfa.png" width="64" alt="GCFA" /><br>
+        <strong>GCFA</strong><br>
+        <sub>GIAC · 2025</sub>
+      </a>
+    </td>
+    <td align="center" width="140">
+      <img src="https://raw.githubusercontent.com/rumaiiis/rumaiiis.github.io/main/assets/images/providers/ec-council.png" width="44" alt="EC-Council" /><br>
+      <strong>CPENT · LPT</strong><br>
+      <sub>EC-Council · 2022</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="140">
+      <img src="https://raw.githubusercontent.com/rumaiiis/rumaiiis.github.io/main/assets/images/providers/microsoft.ico" width="44" alt="Microsoft" /><br>
+      <strong>SC-200</strong><br>
+      <sub>Microsoft · 2026</sub>
+    </td>
+    <td align="center" width="140">
+      <img src="https://raw.githubusercontent.com/rumaiiis/rumaiiis.github.io/main/assets/images/providers/ec-council.png" width="44" alt="EC-Council" /><br>
+      <strong>CEH v11</strong><br>
+      <sub>EC-Council · 2021</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="140">
+      <img src="https://raw.githubusercontent.com/rumaiiis/rumaiiis.github.io/main/assets/images/providers/microsoft.ico" width="44" alt="Microsoft" /><br>
+      <strong>SC-900</strong><br>
+      <sub>Microsoft · 2022</sub>
+    </td>
+    <td align="center" width="140">
+      <img src="https://raw.githubusercontent.com/rumaiiis/rumaiiis.github.io/main/assets/images/providers/microsoft.ico" width="44" alt="Microsoft" /><br>
+      <strong>AZ-900</strong><br>
+      <sub>Microsoft · 2022</sub>
+    </td>
+  </tr>
+</table>
 
 ## `> stats`
 
