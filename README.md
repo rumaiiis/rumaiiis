@@ -343,6 +343,15 @@ I convert attacker behavior and telemetry into practical detections, stronger vi
         <img src="https://img.shields.io/badge/Ops-050b08?style=flat-square&logoColor=00ff88" alt="Ops" />
       </p>
     </td>
+    <td width="33%" valign="top">
+      <h3><a href="https://github.com/rumaiiis/attack-simulation-framework">attack-simulation-framework</a></h3>
+      <p>Agent-based adversary emulation for purple team exercises. MITRE ATT&CK technique library, campaign playbooks, detection gap scoring, HTML reports with SVG charts. 85 tests.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Purple_Team-050b08?style=flat-square&logoColor=00ff88" alt="Purple Team" />
+        <img src="https://img.shields.io/badge/ATT%26CK-050b08?style=flat-square&logoColor=00ff88" alt="ATT&CK" />
+        <img src="https://img.shields.io/badge/Emulation-050b08?style=flat-square&logoColor=00ff88" alt="Emulation" />
+      </p>
+    </td>
   </tr>
 </table>
 
