@@ -138,12 +138,12 @@ I convert attacker behavior and telemetry into practical detections, stronger vi
 
 | | |
 |---|---|
+| :green_circle: [Purple Team Attack Simulation with Playbooks](https://rumaiiis.github.io/blog/purple-team-attack-simulation-playbooks/) | Agent-based adversary emulation, playbook design, detection gap measurement |
+| :green_circle: [Measuring ATT&CK Coverage Gaps](https://rumaiiis.github.io/blog/measuring-attack-coverage-gaps/) | Coverage mapping, 4-state matrix, prioritization by threat relevance, trend tracking |
+| :green_circle: [Container Security Scanning in CI/CD](https://rumaiiis.github.io/blog/container-security-scanning-ci-cd/) | Dockerfile/K8s scanning, layer analysis, OPA policy generation |
 | :green_circle: [Threat Intel Feed Overlap Problem](https://rumaiiis.github.io/blog/threat-intel-feed-overlap-problem/) | Feed deduplication, relevance scoring, building a weekly digest pipeline |
 | :green_circle: [Automating SIEM Rule Conversion](https://rumaiiis.github.io/blog/automating-siem-rule-conversion/) | Sigma as lingua franca, field mapping, SPL/KQL/YARA-L conversion |
-| :green_circle: [Cloud IAM Misconfigurations That Get You Breached](https://rumaiiis.github.io/blog/cloud-iam-misconfigurations-that-get-you-breached/) | Overprivileged service accounts, wildcard policies, stale credentials |
 | :green_circle: [Detecting LLM-Powered Offensive Agents](https://rumaiiis.github.io/blog/detecting-llm-offensive-agents/) | Behavioral detection dimensions for autonomous LLM agents, Sigma correlation rules, KQL translation |
-| :green_circle: [Building a DFIR Triage Tool in Python](https://rumaiiis.github.io/blog/building-dfir-triage-tool-python/) | EVTX parsing, pattern matching, super-timeline generation, HTML reporting |
-| :green_circle: [SOC Metrics That Actually Matter](https://rumaiiis.github.io/blog/soc-metrics-that-actually-matter/) | MTTD, MTTR, false positive rate, detection coverage ratio, escalation accuracy |
 
 ---
 
