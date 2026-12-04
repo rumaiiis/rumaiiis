@@ -98,6 +98,13 @@ I convert attacker behavior and telemetry into practical detections, stronger vi
   </tr>
   <tr>
     <td align="center" width="150">
+      <img src="https://raw.githubusercontent.com/rumaiiis/rumaiiis.github.io/main/assets/images/providers/microsoft.ico" width="52" alt="Microsoft" /><br>
+      <strong>SC-200</strong><br>
+      <sub>Security Operations Analyst</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="150">
       <img src="https://raw.githubusercontent.com/rumaiiis/rumaiiis.github.io/main/assets/images/providers/ec-council.png" width="52" alt="EC-Council" /><br>
       <strong>CEH v11</strong><br>
       <sub>EC-Council · passed 2021, lapsed</sub>
