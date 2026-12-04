@@ -92,39 +92,32 @@ I convert attacker behavior and telemetry into practical detections, stronger vi
     </td>
     <td align="center" width="150">
       <img src="https://raw.githubusercontent.com/rumaiiis/rumaiiis.github.io/main/assets/images/providers/ec-council.png" width="52" alt="EC-Council" /><br>
-      <strong>CPENT v1 · LPT (Master)</strong><br>
-      <sub>EC-Council · passed 2022, renewal in progress</sub>
+      <strong>CPENT · LPT (Master)</strong><br>
+      <sub>EC-Council · 2022</sub>
     </td>
   </tr>
   <tr>
     <td align="center" width="150">
       <img src="https://raw.githubusercontent.com/rumaiiis/rumaiiis.github.io/main/assets/images/providers/microsoft.ico" width="52" alt="Microsoft" /><br>
       <strong>SC-200</strong><br>
-      <sub>Security Operations Analyst</sub>
+      <sub>Security Operations Analyst · 2026</sub>
     </td>
-  </tr>
-  <tr>
     <td align="center" width="150">
       <img src="https://raw.githubusercontent.com/rumaiiis/rumaiiis.github.io/main/assets/images/providers/ec-council.png" width="52" alt="EC-Council" /><br>
       <strong>CEH v11</strong><br>
-      <sub>EC-Council · passed 2021, lapsed</sub>
-    </td>
-    <td align="center" width="150">
-      <img src="https://raw.githubusercontent.com/rumaiiis/rumaiiis.github.io/main/assets/images/providers/microsoft.ico" width="52" alt="Microsoft" /><br>
-      <strong>SC-200 · SC-900</strong><br>
-      <sub>Microsoft · Security Operations Analyst Associate (2026)</sub>
+      <sub>EC-Council · 2021</sub>
     </td>
   </tr>
   <tr>
     <td align="center" width="150">
       <img src="https://raw.githubusercontent.com/rumaiiis/rumaiiis.github.io/main/assets/images/providers/microsoft.ico" width="52" alt="Microsoft" /><br>
-      <strong>AZ-900</strong><br>
-      <sub>Microsoft</sub>
+      <strong>SC-900</strong><br>
+      <sub>Security Fundamentals · 2022</sub>
     </td>
     <td align="center" width="150">
-      <img src="https://raw.githubusercontent.com/rumaiiis/rumaiiis.github.io/main/assets/images/providers/fortinet.ico" width="52" alt="Fortinet" /><br>
-      <strong>NSE 1</strong><br>
-      <sub>Fortinet</sub>
+      <img src="https://raw.githubusercontent.com/rumaiiis/rumaiiis.github.io/main/assets/images/providers/microsoft.ico" width="52" alt="Microsoft" /><br>
+      <strong>AZ-900</strong><br>
+      <sub>Azure Fundamentals · 2022</sub>
     </td>
   </tr>
 </table>
@@ -357,8 +350,6 @@ I convert attacker behavior and telemetry into practical detections, stronger vi
         <img src="https://img.shields.io/badge/Monitoring-050b08?style=flat-square&logoColor=00ff88" alt="Monitoring" />
         <img src="https://img.shields.io/badge/Ops-050b08?style=flat-square&logoColor=00ff88" alt="Ops" />
       </p>
-    </td>
-    <td width="33%" valign="top">
     </td>
   </tr>
 </table>
