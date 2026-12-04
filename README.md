@@ -301,6 +301,64 @@ I convert attacker behavior and telemetry into practical detections, stronger vi
       </p>
     </td>
     <td width="33%" valign="top">
+      <h3><a href="https://github.com/rumaiiis/sigma-rule-generator">sigma-rule-generator</a></h3>
+      <p>Auto-generate Sigma detection rules from Windows event log samples. Template-based generation, MITRE ATT&CK enrichment, rule validation, batch processing. 70 tests.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Sigma-050b08?style=flat-square&logoColor=00ff88" alt="Sigma" />
+        <img src="https://img.shields.io/badge/Detection-050b08?style=flat-square&logoColor=00ff88" alt="Detection" />
+        <img src="https://img.shields.io/badge/Automation-050b08?style=flat-square&logoColor=00ff88" alt="Automation" />
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top">
+      <h3><a href="https://github.com/rumaiiis/attack-path-mapper">attack-path-mapper</a></h3>
+      <p>Map attack paths through AD and cloud environments. Identity graph, BFS/DFS path finding, Kerberoast and delegation analysis, privilege escalation chain detection. 49 tests.</p>
+      <p>
+        <img src="https://img.shields.io/badge/AD-050b08?style=flat-square&logoColor=00ff88" alt="AD" />
+        <img src="https://img.shields.io/badge/Attack%20Path-050b08?style=flat-square&logoColor=00ff88" alt="Attack Path" />
+        <img src="https://img.shields.io/badge/IAM-050b08?style=flat-square&logoColor=00ff88" alt="IAM" />
+      </p>
+    </td>
+    <td width="33%" valign="top">
+      <h3><a href="https://github.com/rumaiiis/malware-config-extractor">malware-config-extractor</a></h3>
+      <p>Extract C2 addresses, encryption keys, and config data from malware samples. PE analysis, XOR brute-force decoder, family-specific extractors, STIX and YARA export. 65 tests.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Malware-050b08?style=flat-square&logoColor=00ff88" alt="Malware" />
+        <img src="https://img.shields.io/badge/Reverse%20Eng-050b08?style=flat-square&logoColor=00ff88" alt="Reverse Engineering" />
+        <img src="https://img.shields.io/badge/STIX-050b08?style=flat-square&logoColor=00ff88" alt="STIX" />
+      </p>
+    </td>
+    <td width="33%" valign="top">
+      <h3><a href="https://github.com/rumaiiis/container-security-scanner">container-security-scanner</a></h3>
+      <p>Scan Dockerfiles and Kubernetes manifests for security misconfigurations. Privileged containers, root users, missing limits, dangerous capabilities. HTML and JSON reports. 62 tests.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Docker-050b08?style=flat-square&logoColor=00ff88" alt="Docker" />
+        <img src="https://img.shields.io/badge/K8s-050b08?style=flat-square&logoColor=00ff88" alt="Kubernetes" />
+        <img src="https://img.shields.io/badge/Security-050b08?style=flat-square&logoColor=00ff88" alt="Security" />
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top">
+      <h3><a href="https://github.com/rumaiiis/honeypot-logger">honeypot-logger</a></h3>
+      <p>Lightweight honeypot with SSH, HTTP, and SMB listeners. Attacker profiling, session tracking, IOC export as CSV and STIX 2.1, dark-themed activity reports. 48 tests.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Deception-050b08?style=flat-square&logoColor=00ff88" alt="Deception" />
+        <img src="https://img.shields.io/badge/Honeypot-050b08?style=flat-square&logoColor=00ff88" alt="Honeypot" />
+        <img src="https://img.shields.io/badge/IOC-050b08?style=flat-square&logoColor=00ff88" alt="IOC" />
+      </p>
+    </td>
+    <td width="33%" valign="top">
+      <h3><a href="https://github.com/rumaiiis/log-source-monitor">log-source-monitor</a></h3>
+      <p>SIEM log source health monitoring. Volume anomaly detection (z-score), ingestion gap alerts, format drift detection, stale source flagging. HTML health dashboard. 56 tests.</p>
+      <p>
+        <img src="https://img.shields.io/badge/SIEM-050b08?style=flat-square&logoColor=00ff88" alt="SIEM" />
+        <img src="https://img.shields.io/badge/Monitoring-050b08?style=flat-square&logoColor=00ff88" alt="Monitoring" />
+        <img src="https://img.shields.io/badge/Ops-050b08?style=flat-square&logoColor=00ff88" alt="Ops" />
+      </p>
+    </td>
+    <td width="33%" valign="top">
     </td>
   </tr>
 </table>
