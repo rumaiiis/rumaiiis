@@ -8,8 +8,12 @@
       <stop stop-color="#00FF88"/>
       <stop offset="1" stop-color="#0AAE66"/>
     </linearGradient>
+    <linearGradient id="chartFill" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#00FF88" stop-opacity="0.3"/>
+      <stop offset="1" stop-color="#00FF88" stop-opacity="0"/>
+    </linearGradient>
     <filter id="softGlow" x="-20%" y="-20%" width="140%" height="140%">
-      <feGaussianBlur stdDeviation="6" result="blur"/>
+      <feGaussianBlur stdDeviation="4" result="blur"/>
       <feMerge>
         <feMergeNode in="blur"/>
         <feMergeNode in="SourceGraphic"/>
@@ -17,58 +21,164 @@
     </filter>
   </defs>
 
+  <!-- Background -->
   <rect width="640" height="360" rx="22" fill="url(#bg)"/>
 
-  <g opacity="0.2">
-    <path d="M0 54H640M0 108H640M0 162H640M0 216H640M0 270H640M0 324H640" stroke="#00FF88" stroke-width="0.8"/>
-    <path d="M64 0V360M128 0V360M192 0V360M256 0V360M320 0V360M384 0V360M448 0V360M512 0V360M576 0V360" stroke="#00FF88" stroke-width="0.8"/>
+  <!-- Grid -->
+  <g opacity="0.08">
+    <path d="M0 54H640M0 108H640M0 162H640M0 216H640M0 270H640M0 324H640" stroke="#00FF88" stroke-width="0.6"/>
+    <path d="M64 0V360M128 0V360M192 0V360M256 0V360M320 0V360M384 0V360M448 0V360M512 0V360M576 0V360" stroke="#00FF88" stroke-width="0.6"/>
   </g>
 
-  <rect x="24" y="24" width="592" height="312" rx="18" fill="#03110C" stroke="#0B6E46" stroke-width="1.2"/>
-  <rect x="24" y="24" width="592" height="36" rx="18" fill="#051A12"/>
-  <circle cx="48" cy="42" r="5" fill="#00FF88" opacity="0.9"/>
-  <circle cx="66" cy="42" r="5" fill="#0AAE66" opacity="0.7"/>
-  <circle cx="84" cy="42" r="5" fill="#7DFFB7" opacity="0.5"/>
+  <!-- Terminal window -->
+  <rect x="24" y="24" width="592" height="312" rx="16" fill="#03110C" stroke="#0B6E46" stroke-width="1"/>
 
-  <text x="114" y="47" fill="#CFFFE1" font-family="'Fira Code', monospace" font-size="15">root@rumais:~# monitor --live</text>
+  <!-- Title bar -->
+  <rect x="24" y="24" width="592" height="34" rx="16" fill="#051A12"/>
+  <rect x="24" y="42" width="592" height="16" fill="#051A12"/>
+  <circle cx="46" cy="41" r="4.5" fill="#FF5F57" opacity="0.8"/>
+  <circle cx="62" cy="41" r="4.5" fill="#FEBC2E" opacity="0.8"/>
+  <circle cx="78" cy="41" r="4.5" fill="#28C840" opacity="0.8"/>
+  <text x="320" y="45" fill="#5A7A6A" font-family="'Fira Code',monospace" font-size="11" text-anchor="middle">soc-monitor v2.1 -- rumais@soc:~/detections</text>
 
-  <g font-family="'Fira Code', monospace" fill="#CFFFE1">
-    <text x="48" y="102" font-size="15">$ stack status</text>
-    <text x="48" y="130" font-size="14" fill="#7DFFB7">[online]</text>
-    <text x="132" y="130" font-size="14">wazuh</text>
-    <text x="48" y="156" font-size="14" fill="#7DFFB7">[online]</text>
-    <text x="132" y="156" font-size="14">crowdstrike</text>
-    <text x="48" y="182" font-size="14" fill="#7DFFB7">[online]</text>
-    <text x="132" y="182" font-size="14">sentinelone</text>
-    <text x="48" y="208" font-size="14" fill="#7DFFB7">[active]</text>
-    <text x="132" y="208" font-size="14">atomic-red-team</text>
-    <text x="48" y="234" font-size="14" fill="#7DFFB7">[loaded]</text>
-    <text x="132" y="234" font-size="14">sigma / yara / vectr</text>
+  <!-- Left panel: status -->
+  <g font-family="'Fira Code',monospace">
+    <!-- Prompt -->
+    <text x="40" y="80" font-size="12" fill="#00FF88">$</text>
+    <text x="54" y="80" font-size="12" fill="#CFFFE1">soc-status --live</text>
+
+    <!-- Services -->
+    <text x="40" y="106" font-size="11" fill="#28C840">●</text>
+    <text x="56" y="106" font-size="11" fill="#8BFFBE">Sentinel</text>
+    <text x="140" y="106" font-size="10" fill="#5A7A6A">42 rules active</text>
+
+    <text x="40" y="126" font-size="11" fill="#28C840">●</text>
+    <text x="56" y="126" font-size="11" fill="#8BFFBE">Wazuh</text>
+    <text x="140" y="126" font-size="10" fill="#5A7A6A">312 decoders</text>
+
+    <text x="40" y="146" font-size="11" fill="#28C840">●</text>
+    <text x="56" y="146" font-size="11" fill="#8BFFBE">CrowdStrike</text>
+    <text x="140" y="146" font-size="10" fill="#5A7A6A">connected</text>
+
+    <text x="40" y="166" font-size="11" fill="#FEBC2E">●</text>
+    <text x="56" y="166" font-size="11" fill="#8BFFBE">Sigma</text>
+    <text x="140" y="166" font-size="10" fill="#5A7A6A">750+ rules loaded</text>
+
+    <!-- Divider -->
+    <line x1="40" y1="182" x2="260" y2="182" stroke="#0B6E46" stroke-width="0.5"/>
+
+    <!-- Detection stats -->
+    <text x="40" y="200" font-size="12" fill="#00FF88">$</text>
+    <text x="54" y="200" font-size="12" fill="#CFFFE1">detection-stats --24h</text>
+
+    <text x="40" y="224" font-size="11" fill="#5A7A6A">events processed</text>
+    <text x="190" y="224" font-size="11" fill="#00FF88">847,291</text>
+
+    <text x="40" y="244" font-size="11" fill="#5A7A6A">rules matched</text>
+    <text x="190" y="244" font-size="11" fill="#FEBC2E">1,247</text>
+
+    <text x="40" y="264" font-size="11" fill="#5A7A6A">true positives</text>
+    <text x="190" y="264" font-size="11" fill="#28C840">94.2%</text>
+
+    <text x="40" y="284" font-size="11" fill="#5A7A6A">MTTD</text>
+    <text x="190" y="284" font-size="11" fill="#00FF88">4m 12s</text>
+
+    <!-- Blinking cursor -->
+    <text x="40" y="314" font-size="12" fill="#00FF88">$</text>
+    <rect x="54" y="303" width="8" height="14" fill="#00FF88">
+      <animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/>
+    </rect>
   </g>
 
-  <g filter="url(#softGlow)">
-    <rect x="392" y="98" width="168" height="118" rx="14" fill="#03140D" stroke="#00FF88" stroke-width="1.2"/>
-    <path d="M412 188L440 144L466 170L490 126L520 158L542 132" stroke="url(#glow)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
-      <animate attributeName="d" dur="4s" repeatCount="indefinite"
-        values="M412 188L440 144L466 170L490 126L520 158L542 132;
-                M412 180L440 156L466 146L490 168L520 138L542 148;
-                M412 188L440 144L466 170L490 126L520 158L542 132"/>
-    </path>
-    <circle cx="490" cy="126" r="4" fill="#00FF88">
-      <animate attributeName="cy" dur="4s" repeatCount="indefinite"
-        values="126;168;126"/>
+  <!-- Right panel: chart -->
+  <g transform="translate(290, 70)">
+    <!-- Chart box -->
+    <rect width="300" height="130" rx="8" fill="#020D08" stroke="#0B6E46" stroke-width="0.8"/>
+
+    <!-- Chart title -->
+    <text x="12" y="18" font-family="'Fira Code',monospace" font-size="10" fill="#5A7A6A">detection volume (24h)</text>
+    <text x="248" y="18" font-family="'Fira Code',monospace" font-size="9" fill="#28C840">LIVE</text>
+    <circle cx="242" cy="15" r="3" fill="#28C840" opacity="0.8">
+      <animate attributeName="opacity" values="0.8;0.3;0.8" dur="2s" repeatCount="indefinite"/>
     </circle>
+
+    <!-- Y-axis labels -->
+    <text x="8" y="42" font-family="'Fira Code',monospace" font-size="8" fill="#3A5A4A">1.2k</text>
+    <text x="8" y="68" font-family="'Fira Code',monospace" font-size="8" fill="#3A5A4A">800</text>
+    <text x="8" y="94" font-family="'Fira Code',monospace" font-size="8" fill="#3A5A4A">400</text>
+    <text x="12" y="118" font-family="'Fira Code',monospace" font-size="8" fill="#3A5A4A">0</text>
+
+    <!-- Grid lines -->
+    <g opacity="0.15" stroke="#0B6E46" stroke-width="0.5">
+      <line x1="36" y1="38" x2="288" y2="38"/>
+      <line x1="36" y1="64" x2="288" y2="64"/>
+      <line x1="36" y1="90" x2="288" y2="90"/>
+      <line x1="36" y1="114" x2="288" y2="114"/>
+    </g>
+
+    <!-- Area fill under the line -->
+    <path d="M42 98 L62 82 L82 90 L102 72 L122 60 L142 68 L162 52 L182 44 L202 56 L222 42 L242 38 L262 46 L280 40 L280 114 L42 114 Z" fill="url(#chartFill)"/>
+
+    <!-- Chart line with animation -->
+    <path d="M42 98 L62 82 L82 90 L102 72 L122 60 L142 68 L162 52 L182 44 L202 56 L222 42 L242 38 L262 46 L280 40" stroke="#00FF88" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none" filter="url(#softGlow)">
+      <animate attributeName="d" dur="6s" repeatCount="indefinite"
+        values="M42 98 L62 82 L82 90 L102 72 L122 60 L142 68 L162 52 L182 44 L202 56 L222 42 L242 38 L262 46 L280 40;
+                M42 92 L62 88 L82 78 L102 84 L122 56 L142 62 L162 48 L182 54 L202 42 L222 50 L242 44 L262 38 L280 42;
+                M42 98 L62 82 L82 90 L102 72 L122 60 L142 68 L162 52 L182 44 L202 56 L222 42 L242 38 L262 46 L280 40"/>
+    </path>
+
+    <!-- Data point dot -->
+    <circle cx="280" cy="40" r="3" fill="#00FF88" filter="url(#softGlow)">
+      <animate attributeName="cy" dur="6s" repeatCount="indefinite" values="40;42;40"/>
+      <animate attributeName="opacity" values="1;0.6;1" dur="1.5s" repeatCount="indefinite"/>
+    </circle>
+
+    <!-- X-axis labels -->
+    <text x="42" y="126" font-family="'Fira Code',monospace" font-size="7" fill="#3A5A4A">00:00</text>
+    <text x="122" y="126" font-family="'Fira Code',monospace" font-size="7" fill="#3A5A4A">08:00</text>
+    <text x="202" y="126" font-family="'Fira Code',monospace" font-size="7" fill="#3A5A4A">16:00</text>
+    <text x="262" y="126" font-family="'Fira Code',monospace" font-size="7" fill="#3A5A4A">now</text>
   </g>
 
-  <text x="48" y="286" fill="#7DFFB7" font-family="'Fira Code', monospace" font-size="14">$ detection_engine --mode live_telemetry</text>
-  <text x="48" y="312" fill="#CFFFE1" font-family="'Fira Code', monospace" font-size="14">response:</text>
-  <text x="138" y="312" fill="#00FF88" font-family="'Fira Code', monospace" font-size="14">stable</text>
+  <!-- Right panel: mini stats boxes -->
+  <g transform="translate(290, 212)">
+    <!-- Alert severity boxes -->
+    <rect width="95" height="52" rx="6" fill="#020D08" stroke="#0B6E46" stroke-width="0.8"/>
+    <text x="12" y="18" font-family="'Fira Code',monospace" font-size="8" fill="#5A7A6A">critical</text>
+    <text x="12" y="40" font-family="'Fira Code',monospace" font-size="20" fill="#FF5F57" font-weight="bold">12</text>
 
-  <rect x="206" y="300" width="10" height="16" fill="#00FF88">
-    <animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/>
-  </rect>
+    <rect x="103" y="0" width="95" height="52" rx="6" fill="#020D08" stroke="#0B6E46" stroke-width="0.8"/>
+    <text x="115" y="18" font-family="'Fira Code',monospace" font-size="8" fill="#5A7A6A">high</text>
+    <text x="115" y="40" font-family="'Fira Code',monospace" font-size="20" fill="#FEBC2E" font-weight="bold">47</text>
 
-  <rect x="-640" y="0" width="640" height="360" fill="url(#glow)" opacity="0.06">
-    <animate attributeName="x" values="-640;640" dur="4.5s" repeatCount="indefinite"/>
+    <rect x="206" y="0" width="94" height="52" rx="6" fill="#020D08" stroke="#0B6E46" stroke-width="0.8"/>
+    <text x="218" y="18" font-family="'Fira Code',monospace" font-size="8" fill="#5A7A6A">medium</text>
+    <text x="218" y="40" font-family="'Fira Code',monospace" font-size="20" fill="#00FF88" font-weight="bold">183</text>
+  </g>
+
+  <!-- Right panel: ATT&CK mini heatmap -->
+  <g transform="translate(290, 276)">
+    <rect width="300" height="48" rx="6" fill="#020D08" stroke="#0B6E46" stroke-width="0.8"/>
+    <text x="12" y="16" font-family="'Fira Code',monospace" font-size="8" fill="#5A7A6A">ATT&amp;CK coverage</text>
+
+    <!-- Mini heatmap cells -->
+    <g transform="translate(12, 24)">
+      <rect x="0" y="0" width="18" height="12" rx="2" fill="#00FF88" opacity="0.9"/><text x="3" y="9" font-family="'Fira Code',monospace" font-size="6" fill="#020B07">IA</text>
+      <rect x="22" y="0" width="18" height="12" rx="2" fill="#00FF88" opacity="0.7"/><text x="25" y="9" font-family="'Fira Code',monospace" font-size="6" fill="#020B07">EX</text>
+      <rect x="44" y="0" width="18" height="12" rx="2" fill="#00FF88" opacity="0.8"/><text x="47" y="9" font-family="'Fira Code',monospace" font-size="6" fill="#020B07">PE</text>
+      <rect x="66" y="0" width="18" height="12" rx="2" fill="#FEBC2E" opacity="0.7"/><text x="69" y="9" font-family="'Fira Code',monospace" font-size="6" fill="#020B07">PR</text>
+      <rect x="88" y="0" width="18" height="12" rx="2" fill="#00FF88" opacity="0.6"/><text x="91" y="9" font-family="'Fira Code',monospace" font-size="6" fill="#020B07">DE</text>
+      <rect x="110" y="0" width="18" height="12" rx="2" fill="#00FF88" opacity="0.9"/><text x="113" y="9" font-family="'Fira Code',monospace" font-size="6" fill="#020B07">CA</text>
+      <rect x="132" y="0" width="18" height="12" rx="2" fill="#FEBC2E" opacity="0.5"/><text x="135" y="9" font-family="'Fira Code',monospace" font-size="6" fill="#020B07">DI</text>
+      <rect x="154" y="0" width="18" height="12" rx="2" fill="#00FF88" opacity="0.7"/><text x="157" y="9" font-family="'Fira Code',monospace" font-size="6" fill="#020B07">LM</text>
+      <rect x="176" y="0" width="18" height="12" rx="2" fill="#00FF88" opacity="0.8"/><text x="179" y="9" font-family="'Fira Code',monospace" font-size="6" fill="#020B07">CO</text>
+      <rect x="198" y="0" width="18" height="12" rx="2" fill="#FF5F57" opacity="0.5"/><text x="201" y="9" font-family="'Fira Code',monospace" font-size="6" fill="#020B07">EX</text>
+      <rect x="220" y="0" width="18" height="12" rx="2" fill="#00FF88" opacity="0.6"/><text x="223" y="9" font-family="'Fira Code',monospace" font-size="6" fill="#020B07">IM</text>
+    </g>
+  </g>
+
+  <!-- Scan line effect -->
+  <rect x="24" y="0" width="592" height="2" fill="#00FF88" opacity="0.04" rx="1">
+    <animate attributeName="y" values="24;336;24" dur="8s" repeatCount="indefinite"/>
   </rect>
 </svg>

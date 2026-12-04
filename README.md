@@ -125,15 +125,11 @@ I convert attacker behavior and telemetry into practical detections, stronger vi
 ## `> analytics`
 
 <p>
-  <img height="145" src="https://github-readme-stats.vercel.app/api?username=rumaiiis&show_icons=true&hide_border=true&bg_color=000000&title_color=00ff88&text_color=cfffe1&icon_color=00ff88&ring_color=00ff88" alt="GitHub stats" />
+  <img height="160" src="https://streak-stats.demolab.com/?user=rumaiiis&hide_border=true&background=000000&stroke=00ff88&ring=00ff88&fire=00ff88&currStreakLabel=cfffe1&sideNums=cfffe1&currStreakNum=ffffff&sideLabels=cfffe1&dates=7ee2a8" alt="GitHub streak" />
 </p>
 
 <p>
-  <img height="145" src="https://github-readme-streak-stats.herokuapp.com/?user=rumaiiis&hide_border=true&background=000000&stroke=00ff88&ring=00ff88&fire=00ff88&currStreakLabel=cfffe1&sideNums=cfffe1&currStreakNum=ffffff&sideLabels=cfffe1&dates=7ee2a8" alt="GitHub streak" />
-</p>
-
-<p>
-  <img height="145" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rumaiiis&layout=compact&hide_border=true&bg_color=000000&title_color=00ff88&text_color=cfffe1" alt="Top languages" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rumaiiis&layout=compact&hide_border=true&bg_color=000000&title_color=00ff88&text_color=cfffe1&langs_count=8" alt="Top languages" />
 </p>
 
   </td>
