@@ -81,46 +81,24 @@ I convert attacker behavior and telemetry into practical detections, stronger vi
 
 ## `> certifications`
 
-<table>
-  <tr>
-    <td align="center" width="150">
-      <a href="https://www.credly.com/badges/5a86a15e-c149-4314-ba23-e40ad9f26d44/linked_in?t=sr5uko">
-        <img src="https://raw.githubusercontent.com/rumaiiis/rumaiiis.github.io/main/assets/images/gcfa.png" width="88" alt="GCFA badge" /><br>
-        <strong>GCFA</strong><br>
-        <sub>GIAC Certified Forensic Analyst</sub>
-      </a>
-    </td>
-    <td align="center" width="150">
-      <img src="https://raw.githubusercontent.com/rumaiiis/rumaiiis.github.io/main/assets/images/providers/ec-council.png" width="52" alt="EC-Council" /><br>
-      <strong>CPENT · LPT (Master)</strong><br>
-      <sub>EC-Council · 2022</sub>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="150">
-      <img src="https://raw.githubusercontent.com/rumaiiis/rumaiiis.github.io/main/assets/images/providers/microsoft.ico" width="52" alt="Microsoft" /><br>
-      <strong>SC-200</strong><br>
-      <sub>Security Operations Analyst · 2026</sub>
-    </td>
-    <td align="center" width="150">
-      <img src="https://raw.githubusercontent.com/rumaiiis/rumaiiis.github.io/main/assets/images/providers/ec-council.png" width="52" alt="EC-Council" /><br>
-      <strong>CEH v11</strong><br>
-      <sub>EC-Council · 2021</sub>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="150">
-      <img src="https://raw.githubusercontent.com/rumaiiis/rumaiiis.github.io/main/assets/images/providers/microsoft.ico" width="52" alt="Microsoft" /><br>
-      <strong>SC-900</strong><br>
-      <sub>Security Fundamentals · 2022</sub>
-    </td>
-    <td align="center" width="150">
-      <img src="https://raw.githubusercontent.com/rumaiiis/rumaiiis.github.io/main/assets/images/providers/microsoft.ico" width="52" alt="Microsoft" /><br>
-      <strong>AZ-900</strong><br>
-      <sub>Azure Fundamentals · 2022</sub>
-    </td>
-  </tr>
-</table>
+| Cert | Issuer | Year |
+|------|--------|------|
+| **GCFA** -- GIAC Certified Forensic Analyst | GIAC | 2025 |
+| **CPENT · LPT (Master)** | EC-Council | 2022 |
+| **SC-200** -- Security Operations Analyst | Microsoft | 2026 |
+| **CEH v11** -- Certified Ethical Hacker | EC-Council | 2021 |
+| **SC-900** -- Security Fundamentals | Microsoft | 2022 |
+| **AZ-900** -- Azure Fundamentals | Microsoft | 2022 |
+
+## `> stats`
+
+<p>
+  <img src="https://streak-stats.demolab.com/?user=rumaiiis&theme=dark&hide_border=true&background=000000&stroke=0B6E46&ring=00FF88&fire=00FF88&currStreakLabel=CFFFE1&sideNums=CFFFE1&currStreakNum=00FF88&sideLabels=5A7A6A&dates=5A7A6A" alt="GitHub streak" />
+</p>
+
+<p>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rumaiiis&layout=compact&hide_border=true&bg_color=000000&title_color=00ff88&text_color=cfffe1&langs_count=8" alt="Top languages" />
+</p>
 
   </td>
   </tr>
