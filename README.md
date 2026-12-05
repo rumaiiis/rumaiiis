@@ -344,12 +344,63 @@ I convert attacker behavior and telemetry into practical detections, stronger vi
     </td>
     <td width="33%" valign="top">
       <h3><a href="https://github.com/rumaiiis/attack-simulation-framework">attack-simulation-framework</a></h3>
-      <p>Agent-based adversary emulation for purple team exercises. MITRE ATT&CK technique library, campaign playbooks, detection gap scoring, HTML reports with SVG charts. 85 tests.</p>
+      <p>Agent-based adversary emulation for purple team exercises. 191 ATT&CK techniques (Windows + Linux), campaign playbooks, detection gap scoring, professional exercise reports. 110 tests.</p>
       <p>
         <img src="https://img.shields.io/badge/Purple_Team-050b08?style=flat-square&logoColor=00ff88" alt="Purple Team" />
         <img src="https://img.shields.io/badge/ATT%26CK-050b08?style=flat-square&logoColor=00ff88" alt="ATT&CK" />
         <img src="https://img.shields.io/badge/Emulation-050b08?style=flat-square&logoColor=00ff88" alt="Emulation" />
       </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top">
+      <h3><a href="https://github.com/rumaiiis/ransomware-readiness-assessor">ransomware-readiness-assessor</a></h3>
+      <p>Questionnaire-based ransomware readiness assessment. 70 checks across 8 categories, NIST CSF + CIS Controls mapping, weighted scoring, HTML report with SVG charts. 72 tests.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Ransomware-050b08?style=flat-square&logoColor=00ff88" alt="Ransomware" />
+        <img src="https://img.shields.io/badge/NIST_CSF-050b08?style=flat-square&logoColor=00ff88" alt="NIST CSF" />
+        <img src="https://img.shields.io/badge/Assessment-050b08?style=flat-square&logoColor=00ff88" alt="Assessment" />
+      </p>
+    </td>
+    <td width="33%" valign="top">
+      <h3><a href="https://github.com/rumaiiis/llm-security-scanner">llm-security-scanner</a></h3>
+      <p>Blue-team LLM/AI application security scanner. 90+ tests for prompt injection, data leakage, PII exposure, jailbreak resistance, RAG poisoning. OWASP LLM Top 10 mapping. 102 tests.</p>
+      <p>
+        <img src="https://img.shields.io/badge/AI_Security-050b08?style=flat-square&logoColor=00ff88" alt="AI Security" />
+        <img src="https://img.shields.io/badge/LLM-050b08?style=flat-square&logoColor=00ff88" alt="LLM" />
+        <img src="https://img.shields.io/badge/OWASP-050b08?style=flat-square&logoColor=00ff88" alt="OWASP" />
+      </p>
+    </td>
+    <td width="33%" valign="top">
+      <h3><a href="https://github.com/rumaiiis/supply-chain-analyzer">supply-chain-analyzer</a></h3>
+      <p>Dependency security scanner. Typosquatting detection, maintainer compromise signals, abandoned packages, vulnerability checks, license risk. HTML risk reports. 80 tests.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Supply_Chain-050b08?style=flat-square&logoColor=00ff88" alt="Supply Chain" />
+        <img src="https://img.shields.io/badge/Dependencies-050b08?style=flat-square&logoColor=00ff88" alt="Dependencies" />
+        <img src="https://img.shields.io/badge/Risk-050b08?style=flat-square&logoColor=00ff88" alt="Risk" />
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top">
+      <h3><a href="https://github.com/rumaiiis/ad-security-auditor">ad-security-auditor</a></h3>
+      <p>Active Directory security auditor via LDAP. 50+ checks for Kerberos, delegation, ACLs, AD CS, stale accounts, password policy. CIS Benchmark + ATT&CK mapping. 68 tests.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Active_Directory-050b08?style=flat-square&logoColor=00ff88" alt="Active Directory" />
+        <img src="https://img.shields.io/badge/LDAP-050b08?style=flat-square&logoColor=00ff88" alt="LDAP" />
+        <img src="https://img.shields.io/badge/Kerberos-050b08?style=flat-square&logoColor=00ff88" alt="Kerberos" />
+      </p>
+    </td>
+    <td width="33%" valign="top">
+      <h3><a href="https://github.com/rumaiiis/threat-hunting-workbench">threat-hunting-workbench</a></h3>
+      <p>Structured threat hunting management. Hypothesis tracking, evidence collection, KQL/SPL/Sigma query generation, hunt playbooks, ATT&CK gap correlation. 92 tests.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Hunting-050b08?style=flat-square&logoColor=00ff88" alt="Hunting" />
+        <img src="https://img.shields.io/badge/ATT%26CK-050b08?style=flat-square&logoColor=00ff88" alt="ATT&CK" />
+        <img src="https://img.shields.io/badge/KQL-050b08?style=flat-square&logoColor=00ff88" alt="KQL" />
+      </p>
+    </td>
+    <td width="33%" valign="top">
     </td>
   </tr>
 </table>
