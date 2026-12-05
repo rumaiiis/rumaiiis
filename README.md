@@ -395,6 +395,13 @@ I convert attacker behavior and telemetry into practical detections, stronger vi
       </p>
     </td>
     <td width="33%" valign="top">
+      <h3><a href="https://github.com/rumaiiis/security-platform">security-platform</a></h3>
+      <p>Orchestration layer chaining 27 security tools into automated workflows. Attack-to-detect pipelines, posture dashboards, incident response chains. 60 tests.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Platform-050b08?style=flat-square&logoColor=00ff88" alt="Platform" />
+        <img src="https://img.shields.io/badge/Orchestration-050b08?style=flat-square&logoColor=00ff88" alt="Orchestration" />
+        <img src="https://img.shields.io/badge/Automation-050b08?style=flat-square&logoColor=00ff88" alt="Automation" />
+      </p>
     </td>
   </tr>
 </table>
