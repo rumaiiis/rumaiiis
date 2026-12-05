@@ -136,13 +136,7 @@ I convert attacker behavior and telemetry into practical detections, stronger vi
 
 ## `> latest_posts`
 
-<!-- BLOG-POST-LIST:START -->
-- [Purple Team Attack Simulation with Playbooks](https://rumaiiis.github.io/blog/purple-team-attack-simulation-playbooks/)
-- [Measuring ATT&CK Coverage Gaps](https://rumaiiis.github.io/blog/measuring-attack-coverage-gaps/)
-- [Container Security Scanning in CI/CD](https://rumaiiis.github.io/blog/container-security-scanning-ci-cd/)
-- [Threat Intel Feed Overlap Problem](https://rumaiiis.github.io/blog/threat-intel-feed-overlap-problem/)
-- [Automating SIEM Rule Conversion](https://rumaiiis.github.io/blog/automating-siem-rule-conversion/)
-<!-- BLOG-POST-LIST:END -->
+<!-- BLOG-POST-LIST:START -->- [Cloud Incident Response: AWS Access Key Compromise](https://rumaiiis.github.io/writeups/investigations/cloud-ir-aws-access-key-compromise/)- [PCAP Analysis: Automating Network Forensics](https://rumaiiis.github.io/blog/pcap-analysis-automating-network-forensics/)- [Building YARA Rules from Malware Samples](https://rumaiiis.github.io/writeups/investigations/building-yara-rules-from-malware-samples/)- [Entra ID Security Audit Automation](https://rumaiiis.github.io/blog/entra-id-security-audit-automation/)- [Detection as Code: CI/CD for Sigma Rules](https://rumaiiis.github.io/blog/detection-as-code-ci-cd-sigma/)<!-- BLOG-POST-LIST:END -->
 
 ---
 
